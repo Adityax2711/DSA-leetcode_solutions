@@ -126,6 +126,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0209-minimum-size-subarray-sum](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 ## Linked List
@@ -142,6 +143,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0066-plus-one](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0067-add-binary) |
 | [0523-continuous-subarray-sum](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0523-continuous-subarray-sum) |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2485-find-the-pivot-integer](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2485-find-the-pivot-integer) |
@@ -357,4 +359,28 @@ While problem-solving is language-agnostic, the implementations in this reposito
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0912-sort-an-array) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
