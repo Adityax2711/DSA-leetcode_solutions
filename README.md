@@ -186,6 +186,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [1929-concatenation-of-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -206,6 +207,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
@@ -307,6 +309,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0739-daily-temperatures](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
