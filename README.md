@@ -85,6 +85,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1929-concatenation-of-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1991-find-the-middle-index-in-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2574-left-and-right-sum-differences](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2574-left-and-right-sum-differences) |
@@ -216,6 +217,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [1202-smallest-string-with-swaps](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1306-jump-game-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1306-jump-game-iii) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Breadth-First Search
 |  |
@@ -404,6 +406,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -412,4 +415,16 @@ While problem-solving is language-agnostic, the implementations in this reposito
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
