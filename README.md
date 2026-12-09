@@ -89,6 +89,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2574-left-and-right-sum-differences](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2706-buy-two-chocolates](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2706-buy-two-chocolates) |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2760-longest-even-odd-subarray-with-threshold) |
@@ -209,6 +210,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -244,6 +246,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0974-subarray-sums-divisible-by-k](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1202-smallest-string-with-swaps](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1345-jump-game-iv](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1345-jump-game-iv) |
+| [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Sliding Window
 |  |
@@ -432,4 +435,8 @@ While problem-solving is language-agnostic, the implementations in this reposito
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
