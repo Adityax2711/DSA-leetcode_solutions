@@ -89,6 +89,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2574-left-and-right-sum-differences](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2706-buy-two-chocolates](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2706-buy-two-chocolates) |
@@ -188,6 +189,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0067-add-binary](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0067-add-binary) |
 | [1929-concatenation-of-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
@@ -246,6 +248,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0974-subarray-sums-divisible-by-k](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1202-smallest-string-with-swaps](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1345-jump-game-iv](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1345-jump-game-iv) |
+| [2295-replace-elements-in-an-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Sliding Window
