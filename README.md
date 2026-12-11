@@ -122,6 +122,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -216,6 +217,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
