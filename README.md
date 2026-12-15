@@ -225,6 +225,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0079-word-search) |
+| [0897-increasing-order-search-tree](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0897-increasing-order-search-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1306-jump-game-iii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1306-jump-game-iii) |
@@ -313,6 +314,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 ## Tree
 |  |
 | ------- |
+| [0897-increasing-order-search-tree](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0897-increasing-order-search-tree) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Trie
 |  |
@@ -326,6 +328,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0496-next-greater-element-i](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0739-daily-temperatures) |
+| [0897-increasing-order-search-tree](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0897-increasing-order-search-tree) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -448,4 +451,12 @@ While problem-solving is language-agnostic, the implementations in this reposito
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0897-increasing-order-search-tree](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0897-increasing-order-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0897-increasing-order-search-tree](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
