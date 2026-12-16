@@ -112,6 +112,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0075-sort-colors](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0125-valid-palindrome) |
+| [0148-sort-list](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0344-reverse-string) |
@@ -143,6 +144,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0002-add-two-numbers](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0148-sort-list](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0148-sort-list) |
 ## Math
 |  |
 | ------- |
@@ -175,6 +177,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 | [0056-merge-intervals](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -296,6 +299,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0169-majority-element) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0912-sort-an-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0912-sort-an-array) |
@@ -381,6 +385,7 @@ While problem-solving is language-agnostic, the implementations in this reposito
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/Adityax2711/DSA-leetcode_solutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
